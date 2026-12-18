@@ -5,14 +5,13 @@ build:
   tools:
     python: "3.14"
 
-sphinx:
-  configuration: doc/conf.py
-
-formats: all
-
 python:
   install:
-    - method: pip
+    - method: uv
+      command: sync
       path: .
-      extra_requirements:
+      extras:
         - docs
+
+sphinx:
+  configuration: doc/conf.py
