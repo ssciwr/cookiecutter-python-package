@@ -14,14 +14,14 @@ jobs:
       id-token: write
 
     steps:
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@v7.0.1
 {%- if cookiecutter.version_management == "setuptools_scm" %}
       with:
         # setuptools_scm requires a non-shallow clone of the repository
         fetch-depth: 0
 {%- endif %}
 
-    - uses: actions/setup-python@v7
+    - uses: actions/setup-python@v7.1.0
       name: Install Python
 
     - name: Build SDist
