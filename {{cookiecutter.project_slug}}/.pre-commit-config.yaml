@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.20
+    rev: v0.17.8
     hooks:
       # Run the linter
       - id: ruff-check
@@ -12,22 +12,24 @@ repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
     hooks:
+      # Unify file endings
+      - id: end-of-file-fixer
+      # Apply a file size limit of 500kB
+      - id: check-added-large-files
+      # Check json files for syntax errors
+      - id: check-json
+      # Simple parser validation of e.g. pyproject.toml
+      - id: check-toml
       # Make sure that contained YAML files are well-formed
       - id: check-yaml
       # Trim trailing whitespace of all sorts
       - id: trailing-whitespace
-      # Apply a file size limit of 500kB
-      - id: check-added-large-files
-      # Simple parser validation of e.g. pyproject.toml
-      - id: check-toml
-      # Unify file endings
-      - id: end-of-file-fixer
 {%- if cookiecutter.notebooks %}
 
   # Make sure that Jupyter notebooks under version control
   # have their outputs stripped before committing
   - repo: https://github.com/kynan/nbstripout
-    rev: 0.9.1
+    rev: 0.9.2
     hooks:
       - id: nbstripout
         files: ".ipynb"
