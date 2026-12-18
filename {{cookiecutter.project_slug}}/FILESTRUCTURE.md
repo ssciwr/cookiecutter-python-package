@@ -46,7 +46,7 @@ This is an explanation of the file structure that the cookiecutter generated for
 {%- if cookiecutter.gitlab_ci %}
   * `.gitlab-ci.yml` describes the configuration for Gitlab CI. For further
     reading, we recommend [Gitlabs quick start guide](https://docs.gitlab.com/ee/ci/quick_start/)
-    and the [Gitlab CI configuration reference](https://docs.gitlab.com/ce/ci/yaml/)
+    and the [Gitlab CI configuration reference](https://docs.gitlab.com/ci/yaml/)
 {%- endif %}
 {%- if have_precommit %}
   * `.pre-commit-config.yaml` contains a configuration for the [pre-commit](https://pre-commit.com/)
