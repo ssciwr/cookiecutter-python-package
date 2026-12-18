@@ -16,6 +16,8 @@ def test_push_remote(cookies):
         extra_context={
             'project_name': 'My Python Project',
             'remote_url': 'git@github.com:dokempf/test-gha-python-package.git',
+            'project_slug': 'testghapythonpackage',
+            'version_management': 'setuptools_scm',
         }
     )
     with inside_bake(bake):
