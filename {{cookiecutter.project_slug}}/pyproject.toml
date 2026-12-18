@@ -25,7 +25,7 @@ dynamic = ["version"]
 {%- else %}
 version = "0.0.1"
 {%- endif %}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 {%- if cookiecutter.license != "None" %}
 license-files = ["LICEN[CS]E*"]
 {%- if cookiecutter.license == "MIT" %}
